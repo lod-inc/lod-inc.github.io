@@ -1,0 +1,29 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/3rsd6rjat2lea.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+a:"/_next/static/chunks/0cesp_7ru-00_.js"
+b:"/_next/static/chunks/2tcv4niu-tzkb.js"
+c:I[22016,["$a","$b"],""]
+d:I[65254,["$a","$b"],"ContactForm"]
+e:I[97367,["$3"],"OutletBoundary"]
+f:"$Sreact.suspense"
+12:"ViewportBoundary"
+13:I[97367,["$3"],"$12"]
+14:"MetadataBoundary"
+15:I[97367,["$3"],"$14"]
+16:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","header",null,{"className":"border-b border-line bg-white","children":["$","div",null,{"className":"mx-auto max-w-6xl px-4 py-10 md:px-6 md:py-14","children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ホーム\",\"item\":\"https://lod-inc.github.io/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"お問い合わせ\"}]}"}}],["$","nav",null,{"aria-label":"パンくずリスト","className":"text-sm text-muted","children":["$","ol",null,{"className":"flex flex-wrap items-center gap-x-2 gap-y-1","children":[["$","li","ホーム-0",{"className":"flex items-center gap-2","children":[null,["$","$Lc",null,{"href":"/","className":"underline decoration-line underline-offset-4 hover:text-navy","children":"ホーム"}]]}],["$","li","お問い合わせ-1",{"className":"flex items-center gap-2","children":[["$","span",null,{"aria-hidden":"true","children":"／"}],["$","span",null,{"aria-current":"page","className":"text-navy","children":"お問い合わせ"}]]}]]}]}]],["$","p",null,{"className":"mt-6 text-sm font-medium text-accent","children":"お問い合わせ"}],["$","h1",null,{"className":"mt-3 max-w-3xl font-serif text-3xl leading-snug text-navy md:text-5xl","children":"事業内容や協業について相談する。"}],["$","p",null,{"className":"mt-5 max-w-3xl text-base leading-8 text-muted","children":"種別を選んで、分かる範囲の内容を記入してください。確認のあと、メールで相談内容を送ります。"}]]}]}],["$","div",null,{"className":"mx-auto max-w-3xl px-4 py-12 md:px-6 md:py-16","children":["$","$Ld",null,{"canSubmit":false}]}]],[["$","script","script-0",{"src":"/_next/static/chunks/2tcv4niu-tzkb.js","async":true}]],["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$8"}}]]
+1:[["children",{"s":"contact","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":20,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"お問い合わせ｜株式会社LOD"}],["$","meta","1",{"name":"description","content":"株式会社LODへの協業・代理店、インフルエンサー連携、飲食店の導入相談の窓口です。"}],["$","meta","2",{"name":"application-name","content":"株式会社LOD"}],["$","link","3",{"rel":"canonical","href":"https://lod-inc.github.io/contact/"}],["$","meta","4",{"name":"format-detection","content":"telephone=no, address=no, email=no"}],["$","meta","5",{"property":"og:title","content":"お問い合わせ｜株式会社LOD"}],["$","meta","6",{"property":"og:description","content":"株式会社LODへの協業・代理店、インフルエンサー連携、飲食店の導入相談の窓口です。"}],["$","meta","7",{"property":"og:url","content":"https://lod-inc.github.io/contact/"}],["$","meta","8",{"property":"og:site_name","content":"株式会社LOD"}],["$","meta","9",{"property":"og:locale","content":"ja_JP"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"お問い合わせ｜株式会社LOD"}],["$","meta","13",{"name":"twitter:description","content":"株式会社LODへの協業・代理店、インフルエンサー連携、飲食店の導入相談の窓口です。"}],["$","link","14",{"rel":"icon","href":"/icon?95915faabe849d81","type":"image/png","sizes":"32x32"}],["$","$L16","15",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$8"}},"a":"$@18","u":"$@19","b":"I0E0wDLhj2eQcuk4t8sFo"}
+10:null
+19:true
+8:300
+8:C
+18:0
+6:"$undefined"
+17:"$undefined"
+11:"$undefined"

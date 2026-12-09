@@ -1,0 +1,27 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/3rsd6rjat2lea.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+a:"/_next/static/chunks/0cesp_7ru-00_.js"
+b:I[22016,["$a"],""]
+c:I[97367,["$3"],"OutletBoundary"]
+d:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$3"],"$10"]
+12:"MetadataBoundary"
+13:I[97367,["$3"],"$12"]
+14:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"mx-auto max-w-3xl px-4 py-20 md:px-6","children":[["$","p",null,{"className":"text-sm font-medium text-accent","children":"404"}],["$","h1",null,{"className":"mt-3 font-serif text-4xl text-navy","children":"ページが見つかりません"}],["$","p",null,{"className":"mt-4 text-base leading-8 text-muted","children":"このアドレスのページはありません。アドレスをご確認ください。"}],["$","div",null,{"className":"mt-8 flex flex-col gap-3 sm:flex-row","children":[["$","$Lb",null,{"href":"/","className":"inline-flex min-h-12 items-center justify-center bg-accent px-5 text-center text-sm font-medium text-white transition-colors hover:bg-accent-strong focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy","children":"トップへ戻る"}],["$","$Lb",null,{"href":"/contact","className":"inline-flex min-h-12 items-center justify-center border border-navy/20 bg-white px-5 text-center text-sm font-medium text-navy transition-colors hover:border-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy","children":"事業内容について問い合わせる"}]]}]]}],null,["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":"$@f","v":null,"s":"$8"}}]]
+1:[["children",{"s":"/_not-found","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":20,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"ページが見つかりません｜株式会社LOD"}],["$","meta","1",{"name":"description","content":"指定されたページは見つかりませんでした。"}],["$","meta","2",{"name":"application-name","content":"株式会社LOD"}],["$","meta","3",{"name":"robots","content":"noindex, nofollow"}],["$","meta","4",{"name":"format-detection","content":"telephone=no, address=no, email=no"}],["$","meta","5",{"property":"og:title","content":"株式会社LOD | 飲食店のフードデリバリー導入支援"}],["$","meta","6",{"property":"og:description","content":"株式会社LODは、Uber Eats、出前館、Rocket Nowの導入準備と掲載までの段取りを、全国の飲食店向けに支援します。インフルエンサー、代理店、地域の事業者との協業も受け付けています。"}],["$","meta","7",{"property":"og:url","content":"https://lod-inc.github.io/"}],["$","meta","8",{"property":"og:site_name","content":"株式会社LOD"}],["$","meta","9",{"property":"og:locale","content":"ja_JP"}],["$","meta","10",{"property":"og:image","content":"https://lod-inc.github.io/opengraph-image?77a7ec78e4349cae"}],["$","meta","11",{"property":"og:image:type","content":"image/png"}],["$","meta","12",{"property":"og:image:width","content":"1200"}],["$","meta","13",{"property":"og:image:height","content":"630"}],["$","meta","14",{"property":"og:type","content":"website"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"株式会社LOD | 飲食店のフードデリバリー導入支援"}],["$","meta","17",{"name":"twitter:description","content":"株式会社LODは、Uber Eats、出前館、Rocket Nowの導入準備と掲載までの段取りを、全国の飲食店向けに支援します。インフルエンサー、代理店、地域の事業者との協業も受け付けています。"}],["$","meta","18",{"name":"twitter:image","content":"https://lod-inc.github.io/opengraph-image?77a7ec78e4349cae"}],["$","meta","19",{"name":"twitter:image:type","content":"image/png"}],["$","meta","20",{"name":"twitter:image:width","content":"1200"}],["$","meta","21",{"name":"twitter:image:height","content":"630"}],["$","link","22",{"rel":"icon","href":"/icon?95915faabe849d81","type":"image/png","sizes":"32x32"}],["$","$L14","23",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@15","v":null,"s":"$8"}},"a":"$@16","u":"$@17","b":"I0E0wDLhj2eQcuk4t8sFo"}
+e:null
+17:true
+8:300
+8:C
+16:0
+6:"$undefined"
+15:"$undefined"
+f:"$undefined"
